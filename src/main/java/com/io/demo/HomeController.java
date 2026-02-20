@@ -31,7 +31,7 @@ public class HomeController {
 
 	}
 	
-	@GetMapping("/products")
+	/*@GetMapping("/products")
 	public List<Product> list() {
 	    return productService.listAll();
 	}
@@ -54,7 +54,7 @@ public class HomeController {
 	@DeleteMapping("/products/{id}")
 	public void delete(@PathVariable Integer id) {
 		productService.delete(id);
-	}
+	}*/
 	
 	
 }
